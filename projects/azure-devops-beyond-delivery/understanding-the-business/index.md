@@ -6,11 +6,11 @@ description: >-
   Azure DevOps to support business analysis and change impact assessment.
 ---
 
-# Understanding the business
+# Understanding the Business
 
-[Home](/) · [Projects](/projects/) · [Azure DevOps – Beyond Delivery](../) · **Understanding the business**
+[← Why Look Beyond Delivery?](../why-look-beyond-delivery/) · [Project Overview](../) · [From Business Needs to Requirements →](../from-business-needs-to-requirements/)
 
-## Creating a business to work with
+## Creating a Business to Work With
 
 Before I could explore how Azure DevOps might support an entire
 project lifecycle, I needed a business to work with.
@@ -31,7 +31,7 @@ when working across different business areas and technology solutions.
 The intention was not to design an entire retail business, but
 to establish enough context to make the examples meaningful.
 
-## Understanding how the business operates
+## Understanding How the Business Operates
 
 When starting a new project, one of the first things I want to
 understand is how the business operates and who is responsible
@@ -65,7 +65,7 @@ reused across projects.
 It also gives me a consistent way to identify which business
 areas are responsible for particular processes and solutions.
 
-## Understanding the technology landscape
+## Understanding the Technology Landscape
 
 Understanding the business is only part of the picture.
 I also need to understand the technology that supports it.
@@ -106,7 +106,7 @@ a solution in development.
 This is an illustrative technology landscape for a fictional
 business, not the architecture of a live retail organisation.
 
-## Giving business knowledge a home
+## Giving Business Knowledge a Home
 
 One distinction I wanted to make was between a technology
 platform and the business solutions it supports.
@@ -153,7 +153,7 @@ However, having an established place for that information
 makes it clearer where it should be maintained and where
 someone should look for it.
 
-## Starting a new initiative
+## Starting a New Initiative
 
 With this business context in place, I needed an example
 initiative to explore the rest of the project lifecycle.
@@ -179,9 +179,7 @@ to achieve and begin translating that into requirements.
 
 ---
 
-[← Why look beyond delivery?](../why-look-beyond-delivery/) · [From business needs to requirements →](../from-business-needs-to-requirements/)
-
-[Home](/) · [Projects](/projects/) · [Azure DevOps – Beyond Delivery](../)
+[← Why Look Beyond Delivery?](../why-look-beyond-delivery/) · [Project Overview](../) · [From Business Needs to Requirements →](../from-business-needs-to-requirements/)
 
 ---
 

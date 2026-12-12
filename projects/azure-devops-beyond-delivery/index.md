@@ -6,7 +6,7 @@ description: >-
   and ongoing solution management beyond software delivery.
 ---
 
-# Azure DevOps – Is it really just a delivery tool?
+# Azure DevOps – Is It Really Just a Delivery Tool?
 
 [Home](/) · [Projects](/projects/) · **Azure DevOps – Beyond Delivery**
 
@@ -43,7 +43,7 @@ My aim was not to create another project management methodology, but to
 explore how I could make better use of an existing tool and develop
 something I could use on my own future projects.
 
-## A business to put it into practice
+## A Business to Put It into Practice
 
 I created Northbridge Retail, a fictional omnichannel retailer, to explore
 how this approach could work across a realistic project lifecycle.
@@ -65,21 +65,20 @@ simulated.
 Click the image to enlarge.
 </p>
 
-
-## Explore the project
+## Explore the Project
 
 This case study follows the questions I set out to answer, the decisions
 I made, what I achieved and where I encountered limitations.
 
-1. [Why look beyond delivery?](why-look-beyond-delivery/)
-2. [Understanding the business](understanding-the-business/)
-3. [From business needs to requirements](from-business-needs-to-requirements/)
-4. [Governance and approvals](governance-and-approvals/)
-5. [Managing business processes](managing-business-processes/)
-6. [Connecting requirements to delivery](connecting-requirements-to-delivery/)
-7. [Managing solutions beyond project closure](managing-solutions-beyond-project-closure/)
-8. [Automating requirements traceability](automating-requirements-traceability/)
-9. [What worked and what didn't](outcomes-and-lessons-learned/)
+1. [Why Look Beyond Delivery?](why-look-beyond-delivery/)
+2. [Understanding the Business](understanding-the-business/)
+3. [From Business Needs to Requirements](from-business-needs-to-requirements/)
+4. [Governance and Approvals](governance-and-approvals/)
+5. [Managing Business Processes](managing-business-processes/)
+6. [Connecting Requirements to Delivery](connecting-requirements-to-delivery/)
+7. [Managing Solutions Beyond Project Closure](managing-solutions-beyond-project-closure/)
+8. [Automating Requirements Traceability](automating-requirements-traceability/)
+9. [What Worked and What Didn't](outcomes-and-lessons-learned/)
 
 [Home](/) · [Projects](/projects/) · **Azure DevOps – Beyond Delivery**
 
