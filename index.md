@@ -26,7 +26,7 @@ description: >-
     </p>
 
     <p>
-      This portfolio shows the thinking behind the work: the business problem, the decisions made and the evidence used to validate the outcome. It brings together project showcases, case studies, a delivery framework and notes on the tools I use along the way.
+      This portfolio shows the thinking behind the work: the business problem, the decisions made and the evidence used to assess the outcome. It brings together project showcases, delivery frameworks and notes on the tools I use along the way.
     </p>
 
   </div>
@@ -46,7 +46,21 @@ description: >-
 
 </div>
 
-## Featured Project
+## Featured Projects
+
+<a href="/projects/azure-devops-beyond-delivery/">
+  <img src="/assets/projects/azure-devops-beyond-delivery/fragmented-vs-connected-business-information-small.webp"
+       alt="Conceptual illustration of fragmented and connected business information"
+       width="100%">
+</a>
+
+### Azure DevOps – Beyond Delivery
+
+I wanted to explore whether Azure DevOps could support more than software delivery. Using a fictional retailer as an example, I looked at how business analysis, approvals, process documentation and requirements traceability could be connected, and how that knowledge could be retained beyond project closure. The showcase also looks at where the approach has limitations.
+
+[Explore the case study →](/projects/azure-devops-beyond-delivery/)
+
+<div style="height: 1px; background-color: #eaecef; margin: 28px 0;"></div>
 
 <a href="/projects/azure-devops-governance-analytics/">
   <img src="/assets/projects/azure-devops-analytics/croppedImageBanner.png"
@@ -56,7 +70,7 @@ description: >-
 
 ### Azure DevOps Governance Analytics
 
-An end-to-end analytics case study demonstrating requirements engineering, governance, data preparation, semantic modelling, Power BI development, validation and traceability.
+I wanted to see whether the information already held in Azure DevOps could help managers understand which approvals were outstanding, how long they had been waiting and where requirements might need attention. I used Power BI to explore how that information could be made more useful.
 
 [Explore the case study →](/projects/azure-devops-governance-analytics/)
 
@@ -64,10 +78,7 @@ An end-to-end analytics case study demonstrating requirements engineering, gover
 
 ## Showcase Projects
 
-Practical end-to-end case studies demonstrating how business problems and requirements are translated into working technology and analytics solutions.
-
-Projects include selected evidence from requirements engineering, process analysis, data preparation, semantic modelling, solution design, testing, validation and delivery governance.
-Each showcase explains the problem, approach, implementation and outcome, with selected artefacts provided as evidence of the work.
+My projects start with a business or technology problem and explore practical ways of addressing it. Each case study explains the approach I took, the decisions I made and what I learned, with selected examples of the work.
 
 [Explore Showcase Projects →](/projects/)
 
@@ -75,7 +86,7 @@ Each showcase explains the problem, approach, implementation and outcome, with s
 
 ## Delivery Frameworks
 
-Alongside the showcase projects, I develop structured delivery frameworks that demonstrate how analysis, design, implementation, validation and governance can be connected across an end-to-end delivery lifecycle.
+Alongside the showcase projects, I develop frameworks to help me organise my own work. I use them to explore how activities such as analysis, design, implementation, testing and governance can fit together, without losing sight of the business need.
 
 <a href="/delivery-frameworks/">
   <img src="/assets/delivery-frameworks/power-bi-end-to-end/power-bi-end-to-end-process-public-banner.png"
@@ -95,19 +106,17 @@ The [Learning & Build Notes](/build-notes/) section introduces how I use GitHub,
 
 ## Continuous Professional Development
 
-This portfolio forms part of my ongoing **Continuous Professional Development (CPD)** and provides a structured way to maintain, extend and evidence my professional capability across Business Analysis, Data Analytics and related delivery disciplines.
+This portfolio is part of my ongoing **Continuous Professional Development (CPD)**. Working on these projects gives me an opportunity to build on my experience, learn new skills and stay familiar with the tools and methods I use in business analysis and data analytics.
 
-The projects and reusable frameworks allow me to explore practical approaches, test and refine methods, and maintain hands-on familiarity with the technologies and practices that support modern business change.
-
-The focus is on continuous improvement of professional practice and applying established experience in realistic delivery contexts.
+It also gives me the freedom to try different approaches, understand their limitations and consider how I might apply what I learn to future projects.
 
 <br>
 
 ## Portfolio Content
 
-A CV provides a concise summary of professional experience and achievements. This portfolio complements that summary by presenting selected examples of the analysis, documentation, solution design and implementation work that supports those capabilities.
+A CV summarises my professional experience. I wanted this portfolio to complement it by showing examples of how I approach problems, develop requirements and make decisions throughout a project.
 
-Published material is intentionally curated for professional evaluation and Continuous Professional Development. Full source projects, reusable templates and proprietary framework material are retained privately.
+I share selected examples, documentation and evidence to explain the work. Full source projects, reusable templates and framework material are retained privately.
 
 <!--<<div style="height: 1px; background-color: #eaecef; margin: 28px 0;"></div>>--->
 
