@@ -24,25 +24,29 @@ My approach combines structured analysis with practical delivery experience:
 - Testing and validation: Use evidence to assess whether solutions meet their intended purpose, rather than relying solely on implementation completion.
 - Continuous improvement: Apply lessons learned, automation and emerging technologies where they provide practical value.
 
+I don't see these as a fixed method that every project must follow. The level of analysis, documentation and governance should reflect the nature of the change and the risks involved.
+
 ## Synapex — Putting analysis into practice
 
 Synapex is my professional portfolio and a practical environment for developing, testing and demonstrating approaches to business analysis, data analytics and solution delivery.
 
-Rather than presenting frameworks and templates in isolation, I use projects to explore real problems, apply structured methods and document the decisions and evidence behind the outcomes.
+Many of the projects start with a question about how something could be done differently. I use them to explore possible solutions, understand their limitations and capture the decisions and evidence behind the work.
 
 My published work includes:
 
-- [Azure DevOps Governance Analytics](/projects/azure-devops-governance-analytics/) — Using Power BI to improve visibility of work item health, approval governance and delivery controls.
+- [Azure DevOps – Beyond Delivery](/projects/azure-devops-beyond-delivery/) — Exploring whether Azure DevOps can support the wider project lifecycle, from understanding the business and managing requirements through to governance, delivery, traceability and retaining knowledge beyond project closure. A fictional retailer provides the setting for the demonstration.
+- [Azure DevOps Governance Analytics](/projects/azure-devops-governance-analytics/) — Exploring how Azure DevOps data and Power BI can provide better visibility of outstanding approvals and the health of requirements.
+- [GuitarTabs](/projects/guitar-tabs/) — Developing a personal guitar tablature application through requirements-led design, AI-assisted implementation and iterative testing.
 
-- [GuitarTabs](/projects/guitar-tabs/) — Applying requirements engineering, iterative delivery, AI-assisted implementation and structured validation to a personal software application.
-
-I also maintain a [Power BI Delivery Framework](/delivery-frameworks/power-bi-end-to-end/) and supporting templates designed to encourage consistent analysis, traceability and validation.
+I also maintain a [Power BI Delivery Framework](/delivery-frameworks/power-bi-end-to-end/) and supporting templates that bring together the analysis, design, development and validation activities involved in delivering an analytics solution.
 
 ## Current focus
 
-My current interests include strengthening the connection between business requirements, delivery activities and measurable outcomes.
+I'm particularly interested in how business requirements, governance, delivery and ongoing solution management can be better connected. I want to explore ways of reducing fragmented documentation, making information easier to find and retaining useful business knowledge after a project has closed.
 
-I'm continuing to develop practical examples involving business analysis, delivery governance and data analytics, with an emphasis on solutions that address identifiable problems and provide demonstrable value.
+I'm also continuing to develop my data analytics skills and explore how reporting can help businesses understand their performance, identify exceptions and make better-informed decisions.
+
+These interests form part of my ongoing Continuous Professional Development (CPD). The portfolio gives me an opportunity to remain hands-on, explore unfamiliar technologies and apply what I learn to practical problems.
 
 You can explore the work through my project case studies and [Learning & Build Notes.](/build-notes/)
 
