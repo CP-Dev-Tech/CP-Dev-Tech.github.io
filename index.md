@@ -26,7 +26,11 @@ description: >-
     </p>
 
     <p>
-      This portfolio shows the thinking behind the work: the business problem, the decisions made and the evidence used to assess the outcome. It brings together project showcases, delivery frameworks and notes on the tools I use along the way.
+      This portfolio shows the thinking behind the work: the business problem, the decisions made and the evidence used to assess the outcome. It brings together project showcases, delivery frameworks and notes on the tools I use along the way. Why 'Synapex'? I wanted access to certain solutions, many of which, and capabilites within are only available to Microsoft Business users so I needed a business domain name.
+    </p>
+
+    <p>
+    My background is in business analysis and project delviery rather than in technical specialism. These projest demonstrate my ability to understand and apply technology to solve buisness problems, rather than claim technical expertise.
     </p>
 
   </div>
