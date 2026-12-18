@@ -30,7 +30,7 @@ description: >-
     </p>
 
     <p>
-    My background is in business analysis and project delviery rather than in technical specialism. These projest demonstrate my ability to understand and apply technology to solve buisness problems, rather than claim technical expertise.
+    My background is in business analysis and project delviery rather than in technical specialism. These projects demonstrate my ability to understand and apply technology to solve buisness problems, rather than claim technical expertise.
     </p>
 
   </div>
